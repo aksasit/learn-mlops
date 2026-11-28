@@ -1,1 +1,37 @@
 .qodo
+
+# Python-generated files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# OS and editor files
+.DS_Store
+.vscode/
+
+# Generated databases and visualizations
+*.db
+*.sqlite
+*.sqlite3
+*.png
+
+# Logs and runtime output
+**/logs/
+*.log
+
+# Data generated or managed by DVC
+**/data/
+**/experiments/spam.csv
+
+# MLflow run data and artifacts
+mlartifacts/
+mlruns/
+**/mlartifacts/
+**/mlruns/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Local DVC cache remotes
+**/s3/
